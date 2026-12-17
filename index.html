@@ -1,347 +1,264 @@
-<!-- Developed by Sprooc.ing -->
+<!-- Learn how to build a tailwind file here: https://www.youtube.com/watch?v=VCpfd1NgBD8&list=PL0Zuz27SZ-6M8znNpim8dRiICRrP5HPft&index=2-->
+<!-- MUST CHANGE THE FOLDERNAME IN package.json FIRST -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NexTecH - Database & Website Development in Las Vegas</title>
-    <meta name="description" content="NexTecH - FileMaker consulting, database & website development in Las Vegas. 25+ years, 450+ clients.">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <meta name="description" content="NexTecH - Database & Website Development in Las Vegas">
     <meta name="author" content="NexTecH">
-    <meta name="theme-color" content="#e2e8f0">
-    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://nextechnoz.com">
-    <meta property="og:title" content="NexTecH - Database & Website Development in Las Vegas">
-    <meta property="og:description" content="FileMaker consulting, database & website development in Las Vegas. 25+ years, 450+ clients.">
-    <meta property="og:image" content="https://nextechnoz.com/images/nextech-thumb.png">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Emoji:wght@400&family=Noto+Sans+Mono:wght@400..700&display=swap">
+    <title>NexTecH - Database & Website Development in Las Vegas</title>
     <link rel="stylesheet" href="./css/style.css">
-    <script>document.documentElement.classList.add('js')</script>
-    <script>
-        (function () {
-            var saved; try { saved = localStorage.getItem('theme'); } catch (e) {}
-            var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-            document.documentElement.classList.toggle('dark', dark);
-        })();
-    </script>
+    <link rel="stylesheet" href="./css/hoveranimation.css">
+    <script src="./js/main.js" defer></script>
+    <link rel="icon" href="./images/favicon.png" type="image/x-icon">
+    <meta content="https://nextechnoz.com" property="og:url">
+    <meta content="https://nextechnoz.com/images/nextech-thumb.png" property="og:image">
 </head>
 
-<body class="flex min-h-dvh flex-col bg-slate-400 bg-cover bg-center text-zinc-900 dark:text-white lg:h-dvh lg:overflow-hidden"
-      style="background-image:url(./img/sand.jpg)">
-
-    <h1 class="sr-only">NexTecH: FileMaker consulting, database and website development in Las Vegas</h1>
-
-    <!-- macOS-style menu bar (decorative) -->
-    <header class="z-10 flex shrink-0 select-none justify-between bg-slate-100/60 px-4 py-2 text-sm backdrop-blur-md dark:bg-slate-800/70">
-        <div class="flex items-center space-x-6" aria-hidden="true">
-            <span class="text-lg leading-none">🍌</span>
-            <span class="font-bold">FileMaker Pro</span>
-            <span class="hidden md:block">File</span>
-            <span class="hidden md:block">Edit</span>
-            <span class="hidden md:block">View</span>
-            <span class="hidden md:block">Scripts</span>
+<body class="min-h-screen md:p-4 lg:py-20 mx-auto text-slate-700 bg-slate-200 dark:bg-slate-900 dark:text-white selection:text-sky-500 selection:bg-transparent antialiased">
+    
+    <header class="min-h-80 max-w-6xl flex flex-col md:flex-row md:items-center justify-center md:border border-slate-300 dark:border-slate-700 text-white [text-shadow:_0_4px_8px_rgba(14_165_223_/_0.75)] md:rounded-3xl md:mb-8 mx-auto p-4 py-30 md:py-0 md:px-12" style="background-image: url(./images/background.jpeg);">
+        <div class="md:pr-16 md:py-48">
+            <h1 id="nextech" class="text-5xl md:text-6xl font-bold">NexTecH</h1>
+            <h2 class="text-2xl font-medium">Technology Integration Specialists</h2>
         </div>
-        <div class="flex items-center space-x-6">
-            <svg class="hidden h-4 w-4 md:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor" stroke="none"/></svg>
-            <time id="clock" class="hidden md:block"></time>
-            <span class="hidden md:block">DJ Layland - NexTecH</span>
-            <button id="theme-toggle" type="button" aria-pressed="false" aria-label="Dark mode" title="Switch between light and dark mode" class="-my-1 rounded px-1.5 py-1 text-lg leading-none transition-colors hover:bg-black/10 dark:hover:bg-white/15">◐</button>
+        <div class="max-w-lg py-6">
+            <div class="grid grid-cols-7 gap-3 md:gap-6">
+                <img src="./images/logos/filemaker23.png" alt="FileMaker 2023 app icon">
+                <img src="./images/logos/filemaker18.png" alt="FileMaker 2018 app icon">
+                <img src="./images/logos/wordpress.png" alt="Wordpress app icon">
+                <img src="./images/logos/adobe.png" alt="Adobe Creative Cloud app icon">
+                <img class="" src="./images/logos/camtasia.png" alt="Camtasia 2024 app icon">
+                <img class="" src="./images/logos/html.png" alt="Camtasia 2024 app icon">
+                <img src="./images/logos/apple.png" alt="Apple XCode app icon">
+        </div>
         </div>
     </header>
 
-    <!-- desktop -->
-    <div id="desktop" class="relative flex min-h-0 flex-1 flex-col gap-4 p-2 lg:flex-row lg:items-center lg:justify-center lg:p-6 lg:pr-32">
+    <main class="max-w-6xl mx-auto">
+        <div id="nav" class="overflow-hidden bg-blue-600 dark:bg-blue-800 text-white font-semibold sticky top-0 z-10 md:rounded-full text-center">
+            <div class="p-4 md:p-1 md:space-y-0 flex flex-row flex-wrap justify-between md:justify-around items-center text-lg">
+                <button id="hamburger-button" class="md:hidden focus:outline-none">
+                    &#9776; Menu
+                </button>
+                <nav id="menu" class="py-4 md:text-sm space-y-3 gr/id w-full text-left md:text-center hidden md:inline md:space-x-6 lg:space-x-10" aria-label="main">
+                    <!--<span class="text-xl absolute -mt-1 md:ml-5 lg:ml-9">◐</span><input type="checkbox" class="colormode relative z-10 cursor-pointer -ml-28 opacity-0">-->
+                    <a href="#ourservices" class="hover:opacity-70">#ourServices</a>
+                    <a href="#aboutnextech" class="hover:opacity-70">#aboutNexTecH</a>
+                    <a href="#platformsupport" class="hover:opacity-70">#platformSupport</a>
+                    <a href="http://blog.nextechnoz.com" class="hover:opacity-70" >Blog ↗</a>
+                    <a href="https://www.claris.com/partners/profile/company.10000000212/" class="hover:opacity-70">Claris Partner Network ↗</a> 
+                    <a href="tel:7028047645" class="hidden md:inline hover:opacity-70">Phone↗</a>
+                    <a href="mailto:support@nextechnoz.com" class="hidden md:inline hover:opacity-70">Email↗</a>
+                </nav>
+                <nav class="md:hidden space-x-3" aria-label="main">
+                    <a href="tel:7028047645" class="hover:opacity-70">Phone</a>
+                    <a href="mailto:support@nextechnoz.com" class="hover:opacity-70">Email</a>
+                </nav>
+            </div>
+        </div>
+    
+        <section id="main" class="min-h-screen bg-white sm:border border-slate-300 dark:border-slate-700 dark:bg-slate-800 dark:text-white md:rounded-3xl md:my-8 mx-auto p-4 pt-0">
+            <div id="nextechnoz" class="max-w-xl mx-auto text-center py-12 md:py-28">
+                <p class="text-slate-500 dark:text-slate-400">#NexTecHnoz</p>
+                <h2 class="text-3xl my-3 md:text-4xl font-bold">Just ask: NexTecH knows</h2>
+                <p>We’re FileMaker independent consultants who can provide the expertise you need to build, modify and manage a professional FileMaker solution. All consultants are vetted members of the Claris Business Alliance.</p>
+            </div>
 
-        <!-- window -->
-        <div id="window" class="draggable-win flex w-full flex-col overflow-clip rounded-xl border border-slate-300 bg-slate-50 shadow-2xl ring-1 ring-black/10 dark:border-zinc-600 dark:bg-zinc-800 lg:h-[46rem] lg:max-h-full lg:max-w-6xl lg:overflow-hidden">
-
-            <div id="titlebar" class="drag-bar grid shrink-0 select-none grid-cols-[3.5rem_1fr_3.5rem] items-center border-b border-slate-300 bg-slate-200 px-3 py-2.5 dark:border-zinc-700 dark:bg-zinc-700/80">
-                <div class="flex space-x-1.5">
-                    <button id="minimize" type="button" aria-label="Minimize window" title="Minimize to the dock" class="traffic bg-red-500 hover:brightness-110"></button>
-                    <span class="traffic bg-yellow-500" aria-hidden="true"></span>
-                    <span class="traffic bg-green-500" aria-hidden="true"></span>
+            <div id="stats" class="max-w-4xl space-y-8 md:space-y-0 text-2xl text-center bg-slate-100 dark:bg-slate-700 mx-auto p-10 md:py-16 flex flex-col md:flex-row justify-around md:rounded-xl">
+                <div>
+                    <h3><strong>26+ YEARS</strong><br>in business</h3>
                 </div>
-                <p class="truncate text-center text-sm font-semibold">Script Workspace (nextechnoz (FMSv.24))</p>
-                <span></span>
+                <div>
+                    <h3><strong>70,000+ HOURS</strong><br>of work</h3>
+                </div>
+                <div>
+                    <h3><strong>450+ CLIENTS</strong><br>secured</h3>
+                </div>
             </div>
 
-            <div class="flex min-h-0 flex-1 flex-col lg:grid lg:grid-cols-[16rem_minmax(0,1fr)_16rem]">
-
-                <!-- sidebar -->
-                <aside class="sticky top-0 z-10 flex flex-col border-b border-slate-300 bg-slate-300 dark:border-zinc-600 dark:bg-zinc-700 lg:dark:bg-zinc-700/60 lg:static lg:z-auto lg:overflow-y-auto lg:border-b-0 lg:border-r scroll-thin">
-                    <p class="hidden select-none p-2 text-sm font-bold lg:block">Menu</p>
-                    <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="sections" class="h-12 w-full text-center text-sm font-semibold lg:hidden">
-                        <span aria-hidden="true">☰</span> Menu
-                    </button>
-                    <nav id="sections" aria-label="Sections" class="hidden max-h-[60dvh] overflow-y-auto px-3 pb-3 lg:block lg:max-h-none lg:overflow-visible lg:p-3">
-                        <ul class="space-y-1">
-                            <li><a href="#about" data-panel="about" class="nav-link">About NexTecH</a></li>
-                            <li role="separator" class="sep"><hr class="my-1 border-slate-400 dark:border-zinc-500"></li>
-                            <li>
-                                <a href="#services" data-panel="services" class="nav-link nav-parent">Our services</a>
-                                <ul class="space-y-1">
-                                    <li><a href="#services-dev" data-panel="services-dev" class="nav-link nav-child">Custom development</a></li>
-                                    <li><a href="#services-apps" data-panel="services-apps" class="nav-link nav-child">Custom mobile apps</a></li>
-                                    <li><a href="#services-support" data-panel="services-support" class="nav-link nav-child">Software support</a></li>
-                                    <li><a href="#services-licensing" data-panel="services-licensing" class="nav-link nav-child">FileMaker licensing</a></li>
-                                    <li><a href="#services-web" data-panel="services-web" class="nav-link nav-child">Web apps</a></li>
-                                </ul>
-                            </li>
-                            <li role="separator" class="sep"><hr class="my-1 border-slate-400 dark:border-zinc-500"></li>
-                            <li><a href="#platforms" data-panel="platforms" class="nav-link">Platforms supported</a></li>
-                            <li role="separator" class="sep"><hr class="my-1 border-slate-400 dark:border-zinc-500"></li>
-                            <li><a href="#contact" data-panel="contact" class="nav-link">Contact info</a></li>
-                        </ul>
-                        <p id="no-results" class="hidden px-2 py-1 text-sm opacity-70">No matching scripts.</p>
-                    </nav>
-                </aside>
-
-                <!-- content -->
-                <main id="content" tabindex="-1" class="min-w-0 scroll-mt-12 lg:scroll-mt-0 bg-slate-50 font-['Noto_Sans_Mono',monospace] text-[15px] focus:outline-none dark:bg-zinc-900 lg:overflow-y-auto scroll-thin">
-
-                    <section id="about" class="panel" aria-labelledby="about-h">
-                        <h2 id="about-h" class="panel-bar">About NexTecH</h2>
-                        <div class="panel-body">
-                            <h3 class="!text-2xl sm:!text-4xl">Just Ask - NexTecH knows</h3>
-                            <ol class="script-list">
-                                <li class="comment mb-2">25+ YEARS in business</li>
-                                <li class="comment mb-2">70,000+ HOURS of work</li>
-                                <li class="comment">450+ CLIENTS secured</li>
-                                <li>We’re FileMaker independent consultants who can provide the expertise you need to build, modify and manage a professional FileMaker solution. All consultants are vetted members of the <strong>Claris</strong> Business Alliance.</li>
-                                <li>We have worked with FileMaker Pro since version 1.0, we’re dedicated members of the community, and we WANT to see your business thrive.</li>
-                            </ol>
-                        </div>
-                    </section>
-
-                    <section id="services" class="panel" aria-labelledby="services-h">
-                        <h2 id="services-h" class="panel-bar">Our services</h2>
-                        <div class="panel-body">
-                            <h3 class="!text-2xl">25+ years of technology</h3>
-                            <ol class="script-list">
-                                <li><strong>NexTecH</strong> has an incredible network of partners that help get all manner of jobs done.</li>
-                                <li>Our business has been a member of the FileMaker community/<a href="https://www.claris.com/partners/profile/company.10000000212/" target="_blank" rel="noopener">Claris Partner Network</a> for decades and has forged working relationships with developers, designers, coders, managers, and more.</li>
-                                <li>
-                                    <ul>
-                                        <li>FileMaker certified from versions 1-24</li>
-                                        <li>30+ years combined experience</li>
-                                        <li>Extensive experience with external APIs and WebDirect</li>
-                                    </ul>
-                                </li>
-                            </ol>
-                        </div>
-                    </section>
-
-                    <section id="services-dev" class="panel" aria-labelledby="services-dev-h">
-                        <h2 id="services-dev-h" class="panel-bar">Our services ❖ Custom development</h2>
-                        <div class="panel-body">
-                            <h3>We create a platform to match your workflow and scale with your operations.</h3>
-                            <ol class="script-list">
-                                <li>Our team of experts can work closely with you to understand your specific workflow requirements and design a platform that perfectly aligns with your needs. Whether you have a small team or a large enterprise, our solutions can easily scale to accommodate your growing operations.</li>
-                                <li>With our help, you can streamline your workflow, automate repetitive tasks, and improve overall efficiency. We can integrate various tools and technologies to ensure seamless connectivity and data synchronization across different departments and systems.</li>
-                                <li>Additionally, our solutions are highly customizable, allowing you to add or modify features as your operations evolve. We prioritize user experience and ensure that the system is intuitive and easy to use for all your team members.</li>
-                                <li>By partnering with us, you can leverage our expertise in workflow optimization and technology implementation to create a platform that works for you and the devices used within your company. Depending on your needs, access to your database can be directly through the FileMaker Pro App on your Mac or PC computer, from a web browser via WebDirect for Chromebooks and Android devices, or through the FileMaker Go app on your iPad or iPhone.</li>
-                            </ol>
-                        </div>
-                    </section>
-
-                    <section id="services-apps" class="panel" aria-labelledby="services-apps-h">
-                        <h2 id="services-apps-h" class="panel-bar">Our services ❖ Custom mobile apps</h2>
-                        <div class="panel-body">
-                            <h3>Your database, right away, in your hands!!</h3>
-                            <ol class="script-list">
-                                <li>We can efficiently convert your FileMaker database into an iOS mobile app, readily available on the App Store.</li>
-                                <li>- or -</li>
-                                <li><a href="https://apps.apple.com/us/app/claris-filemaker-go-2023/id1660969871" target="_blank" rel="noopener">FileMaker Go</a> instantly brings your live database to iPhone and iPad. The FileMaker app is an excellent way to:
-                                    <ul>
-                                        <li>Collect job data in the field, and update the database instantly;</li>
-                                        <li>Capture signatures for invoices or delivery receipts;</li>
-                                        <li>Add photos, videos, and audio from mobile device directly.</li>
-                                    </ul>
-                                </li>
-                                <li>- and -</li>
-                                <li>We employ a UI/UX designer to create mobile-friendly interfaces for our solutions. Good UI design is imperative for smaller screens, touch interactions, and mobile-specific features like gestures and swipes.</li>
-                                <li>If you have an existing solution in need of a mobile interface, we can help. Mobile interfaces can later be deployed on either the App Store or on FileMaker Go.</li>
-                            </ol>
-                        </div>
-                    </section>
-
-                    <section id="services-support" class="panel" aria-labelledby="services-support-h">
-                        <h2 id="services-support-h" class="panel-bar">Our services ❖ Software support</h2>
-                        <div class="panel-body">
-                            <h3>We will adapt with your business.</h3>
-                            <ol class="script-list">
-                                <li>As businesses grow and change, their software requirements also evolve.</li>
-                                <li>It is crucial for custom software to be flexible and scalable, allowing for modifications and updates as needed.</li>
-                                <li>We design software with adaptability in mind, and assist businesses in remaining competitive and efficient in the ever-evolving digital landscape.</li>
-                            </ol>
-                        </div>
-                    </section>
-
-                    <section id="services-licensing" class="panel" aria-labelledby="services-licensing-h">
-                        <h2 id="services-licensing-h" class="panel-bar">Our services ❖ FileMaker licensing</h2>
-                        <div class="panel-body">
-                            <h3>We help you get a deal on your plan</h3>
-                            <ol class="script-list">
-                                <li>We can guide you through the process of purchasing a FileMaker license and provide the necessary information and support.</li>
-                                <li>Everyone’s needs are unique, which is why there is a range of options to make sure you get exactly what you need.</li>
-                                <li>Whether it’s a simple User license or something more specific like Concurrencies or Site licenses, we’re here to put together the perfect deal for you.</li>
-                            </ol>
-                        </div>
-                    </section>
-
-                    <section id="services-web" class="panel" aria-labelledby="services-web-h">
-                        <h2 id="services-web-h" class="panel-bar">Our services ❖ Web apps</h2>
-                        <div class="panel-body">
-                            <h3>Custom Web Applications For Your Business</h3>
-                            <ol class="script-list">
-                                <li>Claris offers web capabilities that can provide value to your business performance. By integrating with your custom web applications, you can leverage these features to generate customized reports and gain a deeper understanding of your operations.</li>
-                                <li>We employ a UI/UX designer to create web-friendly interfaces for our solutions. We understand how to optimize for internet connectivity, and address WebDirect-specific features and limitations.</li>
-                                <li>If you have an existing solution in need of web interface optimization, we can help.</li>
-                            </ol>
-                        </div>
-                    </section>
-
-                    <section id="platforms" class="panel" aria-labelledby="platforms-h">
-                        <h2 id="platforms-h" class="panel-bar">Platforms supported</h2>
-                        <div class="panel-body">
-                            <h3 class="!text-2xl">Dozens of Solutions to Business Needs</h3>
-                            <ul class="columns-2 gap-6 leading-loose sm:columns-3 [&amp;&gt;li]:break-inside-avoid">
-                                <li>Claris FileMaker Pro</li>
-                                <li>Claris Cloud</li>
-                                <li>Xcode</li>
-                                <li>WordPress</li>
-                                <li>Excel</li>
-                                <li>FileMaker SDK</li>
-                                <li>Adobe Photoshop</li>
-                                <li>Jetpack</li>
-                                <li>TeamViewer</li>
-                                <li>NFC</li>
-                                <li>GitHub</li>
-                                <li>Adobe Illustrator</li>
-                                <li>TestFlight</li>
-                                <li>Data API</li>
-                                <li>Camtasia</li>
-                                <li>Notion</li>
-                                <li>Adobe XD</li>
-                                <li>OrderMyGear</li>
-                                <li>SCSS</li>
+            <div id="ourservices" class="max-w-3xl mx-auto py-12 md:py-28">
+                <p class="text-slate-500 dark:text-slate-400">#ourServices</p>
+                <h2 class="text-3xl md:text-4xl my-3 font-bold">Decades of experience</h2>
+                <p><strong>NexTecH</strong> has an incredible network of partners that help get all manner of jobs done. Our business has been a member of the Filemaker community/<a href="https://www.claris.com/partners/profile/company.10000000212/" class="underline hover:no-underline">Claris Partner Network</a> for decades and has forged working relationships with developers, designers, coders, managers, and more.</p>
+                
+                <div class="max-w-3xl md:flex md:justify-between mt-6">
+                    <h3 class="text-2xl my-3">Featured Services</h3>
+                    <div class="md:w-2/3 mt-6 sm:flex flex-row flex-wrap divide-y divide-solid md:space-y-reverse dark:divide-slate-600"> 
+                        <span></span>
+                        <details class="grow sm:mx-3 py-3 space-y-3">
+                            <summary class="w-56 py-1 text-xl cursor-pointer hover:opacity-70">Custom Development</summary>
+                            <p><strong>We create a platform to match your workflow and scale with your operations.</strong></p>
+                            <p>Our team of experts can work closely with you to understand your specific workflow requirements and design a platform that perfectly aligns with your needs. Whether you have a small team or a large enterprise, our solutions can easily scale to accommodate your growing operations.</p>
+                            <p>With our help, you can streamline your workflow, automate repetitive tasks, and improve overall efficiency. We can integrate various tools and technologies to ensure seamless connectivity and data synchronization across different departments and systems.</p>
+                            <p>Additionally, our solutions are highly customizable, allowing you to add or modify features as your operations evolve. We prioritize user experience and ensure that the system is intuitive and easy to use for all your team members.</p>
+                            <p>By partnering with us, you can leverage our expertise in workflow optimization and technology implementation to create a platform that works for you and the devices used within our comapany. Depending on your needs, access to your database can be directly through the FileMaker Pro App on your Mac or PC computer, from a web browser via WebDirect for Chromebooks and Android devices, or through the FileMaker Go app on your iPad or iPhone.</p>
+                        </details>
+    
+                        <details class="grow sm:mx-3 py-3 space-y-3">
+                            <summary class="w-56 py-1 text-xl cursor-pointer hover:opacity-70">Custom Mobile Apps</summary>
+                            <p><strong>Your database, right away, in your hands!!</strong></p>
+                            <p>We can efficiently convert your FileMaker database into iOS mobile app, readily available on the App Store.</p>
+                            <p>- or -</p>
+                            <p><a href="https://apps.apple.com/us/app/claris-filemaker-go-2023/id1660969871">Filemaker Go</a> instantly brings your live database to iPhone and iPad. The Filemaker app is an excellent way to:</p>
+                            <ul>
+                                <li>Collect job data in the field, and update the database instantly</li>
+                                <li>Capture signatures for invoices or delivery receipts</li>
+                                <li>Add photos, videos, and audio from mobile device directly</li>
                             </ul>
-                        </div>
-                    </section>
+                            <p>- and -</p>
+                            <p>We employ a UI/UX designer to create mobile-friendly interfaces for our solutions. We understand that good UI design is needed to optimize for smaller screens, touch interactions, and mobile-specific features like gestures and swipes.</p>
+                            <p>If you have an existing solution in need of a mobile interface, we can help. Mobile interfaces can later be deployed on either the App Store or on Filemaker Go.</p>
+                        </details>
+    
+                        <details class="grow sm:mx-3 py-3 space-y-3">
+                            <summary class="w-56 py-1 text-xl cursor-pointer hover:opacity-70">Software Support</summary>
+                            <p><strong>Custom software must not only meet your current needs, but also have the ability to adapt and evolve over time.</strong></p>
+                            <p>As businesses grow and change, their software requirements also evolve.  Therefore, it is crucial for custom software to be flexible and scalable, allowing for modifications and updates as needed. By designing software with adaptability in mind, businesses can future-proof their systems and ensure that they remain competitive and efficient in the ever-evolving digital landscape.</p>
+                        </details>
+                        
+                        <details class="grow sm:mx-3 py-3 space-y-3">
+                            <summary class="w-56 py-1 text-xl cursor-pointer hover:opacity-70">Filemaker Licensing</summary>
+                            <p><strong>We help you get a deal on your plan</strong></p>
+                            <p>We can assist you in purchasing a FileMaker license by guiding you through the process and providing the necessary information and support.</p>
+                            <p>Everyone’s needs are unique, which is why there is a range of options to make sure you get exactly what you need. Whether it’s a simple User license or something more specific like Concurrencies or Site licenses, we’re here to find the perfect deal for you.</p>
+                        </details>
+    
+                        <details class="grow sm:mx-3 py-3">
+                            <summary class="w-56 py-1 text-xl cursor-pointer hover:opacity-70">Hosting</summary>
+                            <p>We'll provide support for the following hosting requirements:</p>
+                            <ul class="p-3 space-y-2 pl-6 list-disc">
+                                <li>Renewal & Restoration of Existing Licenses</li>
+                                <li>Software Upgrades / Additional Licenses</li>
+                                <li>Server Installation and Configuration</li>
+                                <li>On-premise and Off-site options</li>
+                            </ul>
+                        </details>
+    
+                        <details class="grow md:mx-3 py-3 space-y-3">
+                            <summary class="w-56 py-1 text-xl cursor-pointer hover:opacity-70">Web Apps</summary>
+                            <p><strong>Custom Web Applications For Your Business</strong></p>
+                            <p>Claris offers web capabilities that can provide value to your business performance. By integrating with your custom web applications, you can leverage these features to generate customized reports and gain a deeper understanding of your operations.</p>
+                            <p>We employ a UI/UX designer to create web-friendly interfaces for our solutions. We understand how to optimize for internet connectivity, and address Webdirect-specific features and limitations.</p>
+                            <p>If you have an existing solution in need of web interface optimization, we can help.</p>
+                        </details>
+                    </div>   
+                </div>
+            </div>
 
-                    <section id="contact" class="panel" aria-labelledby="contact-h">
-                        <h2 id="contact-h" class="panel-bar">Contact info</h2>
-                        <div class="panel-body">
-                            <h3>Tap in to the power of NexTecH and our extensive network of associates to solve your business challenges.</h3>
-                            <div class="space-y-4">
-                                <address class="rounded-lg border border-slate-300 p-4 not-italic leading-relaxed dark:border-zinc-700">
-                                    <strong>Contact DJ</strong><br>
-                                    Project Manager &amp; Database Specialist<br>
-                                    <a href="mailto:support@nextechnoz.com">support@nextechnoz.com</a><br>
-                                    Tel: <a href="tel:+17027687597">(702) 768-7597</a>
-                                </address>
-                                <address class="rounded-lg border border-slate-300 p-4 not-italic leading-relaxed dark:border-zinc-700">
-                                    <strong>Contact Patti</strong><br>
-                                    Business Manager<br>
-                                    <a href="mailto:patti@nextechnoz.com">patti@nextechnoz.com</a><br>
-                                    Tel: <a href="tel:+17028047645">(702) 804-7645</a>
-                                </address>
-                                <address class="rounded-lg border border-slate-300 p-4 not-italic leading-relaxed dark:border-zinc-700">
-                                    <strong>Office</strong><br>
-                                    2441 Tech Center Ct #107<br>
-                                    Las Vegas, NV 89128
-                                </address>
-                            </div>
-                        </div>
-                    </section>
-                </main>
-
-                <!-- inspector -->
-                <aside class="flex flex-col justify-between border-t border-slate-300 bg-slate-300 dark:border-zinc-600 dark:bg-zinc-700/60 lg:overflow-y-auto lg:border-l lg:border-t-0 scroll-thin">
-                    <div class="p-3">
-                        <label for="search" class="sr-only">Search scripts</label>
-                        <input id="search" type="search" placeholder="🔍 Search..." autocomplete="off" class="hidden w-full rounded-md border border-slate-400 bg-slate-50 px-2 py-1 text-sm lg:block placeholder:text-slate-500 dark:border-zinc-500 dark:bg-zinc-600 dark:placeholder:text-zinc-400">
-                        <ul class="space-y-3 py-5 pl-3 text-sm">
-                            <li class="hover:opacity-70">↗ <a href="https://www.claris.com/partners/profile/company.10000000212/" target="_blank" rel="noopener">Claris Partner Network</a></li>
-                            <li class="hover:opacity-70">↗ <a href="tel:+17028047645">Call</a></li>
-                            <li class="hover:opacity-70">↗ <a href="mailto:support@nextechnoz.com">Email</a></li>
+            <div id="aboutnextech" class="max-w-4xl space-y-8 md:space-y-0 bg-slate-100 dark:bg-slate-700 mx-auto p-6 sm:p-16 flex flex-col md:flex-row justify-around md:rounded-xl">
+                <div class="space-y-3">
+                    <p class="text-slate-500 dark:text-slate-400">#aboutNexTecH</p>
+                    <h3 class="text-2xl font-bold">Who we are</h3>
+                    <p class="">We have worked with FileMaker Pro since version 1.0,
+                        we're dedicated members of the community, and we WANT to see your business thrive.
+                        
+                    </p>
+                    <details class="space-y-3">
+                        <summary class="cursor-pointer hover:opacity-70">About NexTecH</summary>
+                        <p>NexTecH’s Founder, DJ (Daniel James) has decades of information technology experience, with emphasis on software development and network management. Prior to founding NexTecH, DJ was a sole proprietor and graphic designer for Computer Graphic Business Services in Huntington Beach, CA. Now, as the Primary developer for NexTecH, he assists companies in bridging the gap between business and technology. </p>
+                       <p></p>
+                        <p>Primary Management Staff Members </p>
+                        <ul class="space-y-2 pl-6 list-disc">
+                            <li>Patti - Controller and Accounts Manager</li>
+                            <li>Willow - Graphics and Web Technologies Manager</li>
+                            <li>Winston - Content Generation and Audio Manager</li>
+                            <li>Mesay - Project Coordiation and Scheduling Manager</li>
                         </ul>
-                    </div>
-                    <footer class="bg-slate-50 dark:bg-zinc-800">
-                        <p class="px-3 py-1 font-bold">NexTecH</p><hr class="dark:border-zinc-700">
-                        <p class="px-3 py-2 text-sm">Technology Integration Specialists</p><hr class="dark:border-zinc-700">
-                        <p class="px-3 py-2 text-xs text-slate-600 dark:text-zinc-400">© <span id="year">2026</span> NexTecH. All rights reserved. Claris and FileMaker are registered trademarks of Claris International Inc.</p>
-                    </footer>
-                </aside>
+                    </details>
+                </div>
+                <div class="py-6 md:py-12 align-middle">
+                    <img id="cert" class="w-[800px] md:pl-8" src="./images/filemakercertified.png" alt="'FileMaker Certified' banner">
+                </div>
             </div>
-        </div>
 
-        <!-- desktop icons -->
-        <div class="flex select-none justify-center gap-2 lg:absolute lg:right-4 lg:top-4 lg:flex-col lg:justify-start">
-            <a href="mailto:support@nextechnoz.com" class="desk-icon">
-                <img src="./img/email2.png" alt="">
-                <span class="mt-2">Email ↗</span>
-            </a>
-            <a href="http://blog.nextechnoz.com" class="desk-icon">
-                <img src="./img/fmp12.png" alt="">
-                <span class="mt-2">blog.fmp12</span>
-            </a>
-            <a href="#" id="screenshots" title="Coming soon" class="desk-icon">
-                <img src="./img/folder.png" alt="">
-                <span class="mt-2">Screenshots</span>
-            </a>
-        </div>
-    </div>
-
-    <!-- dock -->
-    <div class="flex shrink-0 select-none justify-center px-2 pb-2 pt-1 lg:pb-3">
-        <nav aria-label="Platforms" class="flex items-end gap-1.5 rounded-2xl border border-slate-400/80 bg-slate-400/60 px-2 pb-1.5 pt-2 backdrop-blur-md dark:border-slate-600/80 dark:bg-slate-700/60 sm:gap-3 sm:px-3">
-            <a href="#" id="dock-fm" data-label="FileMaker Pro" class="dock-item" aria-label="FileMaker Pro window">
-                <img src="./img/logos/filemaker23.png" alt="" class="dock-launch w-full">
-                <span class="dock-dot"></span>
-            </a>
-            <a href="#platforms" data-panel="platforms" data-label="FileMaker 18" class="dock-item" aria-label="FileMaker 18 - platforms supported">
-                <img src="./img/logos/filemaker18.png" alt="" class="w-full"><span class="dock-dot opacity-0"></span>
-            </a>
-            <a href="#platforms" data-panel="platforms" data-label="WordPress" class="dock-item" aria-label="WordPress - platforms supported">
-                <img src="./img/logos/wordpress.png" alt="" class="w-full"><span class="dock-dot opacity-0"></span>
-            </a>
-            <a href="#platforms" data-panel="platforms" data-label="Adobe Creative Cloud" class="dock-item" aria-label="Adobe Creative Cloud - platforms supported">
-                <img src="./img/logos/adobe.png" alt="" class="w-full"><span class="dock-dot opacity-0"></span>
-            </a>
-            <a href="#platforms" data-panel="platforms" data-label="Camtasia" class="dock-item" aria-label="Camtasia - platforms supported">
-                <img src="./img/logos/camtasia.png" alt="" class="w-full"><span class="dock-dot opacity-0"></span>
-            </a>
-            <a href="#" id="dock-html" data-label="HTML Editor" class="dock-item" aria-label="HTML Editor" aria-haspopup="dialog" aria-expanded="false">
-                <img src="./img/logos/html.png" alt="" class="w-full"><span id="html-dot" class="dock-dot opacity-0"></span>
-            </a>
-            <a href="#platforms" data-panel="platforms" data-label="Xcode" class="dock-item" aria-label="Xcode - platforms supported">
-                <img src="./img/logos/apple.png" alt="" class="w-full"><span class="dock-dot opacity-0"></span>
-            </a>
-        </nav>
-    </div>
-
-    <!-- HTML editor window (opened from the dock) -->
-    <div id="editor-window" role="dialog" aria-label="HTML editor" class="is-closed draggable-win fixed inset-x-2 bottom-24 z-30 flex h-[45dvh] flex-col overflow-hidden rounded-xl border border-slate-300 bg-slate-50 text-zinc-900 shadow-2xl ring-1 ring-black/10 dark:border-zinc-600 dark:bg-zinc-800 dark:text-white lg:inset-x-auto lg:bottom-auto lg:right-40 lg:top-24 lg:h-[26rem] lg:w-[30rem]">
-        <div id="editor-titlebar" class="drag-bar grid shrink-0 select-none grid-cols-[3.5rem_1fr_3.5rem] items-center border-b border-slate-300 bg-slate-200 px-3 py-2.5 dark:border-zinc-700 dark:bg-zinc-700/80">
-            <div class="flex space-x-1.5">
-                <button id="editor-close" type="button" aria-label="Close HTML editor" title="Close" class="traffic bg-red-500 hover:brightness-110"></button>
-                <span class="traffic bg-yellow-500" aria-hidden="true"></span>
-                <span class="traffic bg-green-500" aria-hidden="true"></span>
+            <div id="platformsupport" class="max-w-3xl mx-auto py-12 md:py-28">
+                <p class="text-slate-500 dark:text-slate-400">#platformSupport</p>
+                <h2 class="text-3xl md:text-4xl my-3 font-bold">Dozens of Solutions to Business Needs</h2>
+                <p>We have developed custom solutions for businesses of all types. 
+                    Our mission is to deliver powerful, easy-to-use solutions for businesses, utilizing the absolute best products to provide top quality services.</p>
+                <div class="text-center flex flex-wrap gap-4 pt-8 justify-center">
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">★ Claris Filemaker Pro</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">★ Claris Cloud</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">★ Xcode</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">★ Wordpress.org</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">Filemaker SDK</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">Adobe Photoshop</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">Jetpack</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">cPanel</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">Excel</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">TeamViewer</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">NFC</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">VSCode</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">Adobe Illustrator</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">TestFlight</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">Data APIs</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">Camtasia</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">Notion</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">Zapier</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">Adobe XD</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">InDesign</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">HTML</p>
+                    <p class="p-1 px-4 rounded-md bg-slate-100 dark:bg-slate-700">CSS</p>
+                </div>
             </div>
-            <p class="truncate text-center text-sm font-semibold">HTML Editor <span id="html-target" class="font-normal opacity-70"></span></p>
-            <button id="html-reset" type="button" title="Restore this section's original HTML" class="justify-self-end rounded px-1.5 py-0.5 text-xs hover:bg-black/10 dark:hover:bg-white/15">Reset</button>
-        </div>
-        <div class="flex min-h-0 flex-1 flex-col gap-1 p-2">
-            <textarea id="html-editor" aria-label="HTML of the section you are viewing" spellcheck="false" autocomplete="off" autocapitalize="off" wrap="off" class="min-h-0 w-full flex-1 resize-none overflow-auto whitespace-pre rounded-md border border-slate-400 bg-white p-2 font-['Noto_Sans_Mono',monospace] text-xs leading-snug dark:border-zinc-500 dark:bg-zinc-900 scroll-thin"></textarea>
-            <p class="text-[11px] leading-tight opacity-70">Edits show live on this page only and aren’t saved. Reload to start over.</p>
-        </div>
-    </div>
 
-    <script src="./js/main.js"></script>
+            <div id="" class="max-w-3xl mx-auto text-center py-12 md:py-14">
+                <h2 class="text-2xl font-bold">Tap in to the power of NexTecH and our extensive network of associates to solve your business challenges.</h2>
+                <details class="mt-10 space-y-10">
+                    <summary class="cursor-pointer hover:opacity-70">Get in Touch</summary>
+                        <div>
+                            <h4 class="text-md font-bold my-2">Contact DJ</h4>
+                            <p>Project Manager & Database Specialist<br>
+                                support@nextechnoz.com<br>
+                                Tel: (702) 768-7597</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-md font-bold my-2">Contact Patti</h4>
+                            <p>Business Manager<br>
+                                patti@nextechnoz.com<br>
+                                    Tel: (702) 804-7645</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-md font-bold my-2">Contact Willow</h4>
+                            <p>Database & Web Interface Designer<br>
+                                willow@nextechnoz.com</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-md font-bold my-2">Office</h4>
+                           <p>
+                            2441 Tech Center Ct #107<br>
+                            Las Vegas, NV 89128
+                           </p>
+                        </div>
+                </details>
+            </div>
+
+            <img id="office" class="w-full rounded-xl" src="./images/2421-Tech-Center-Ct-Las-Vegas-NV-Main-Image-Edit-1-Large.jpg.webp" alt="Tech Center Ct. office building under a sunset, a glowing pink sky">
+        </section>
+    </main>
+
+    <footer class="max-w-6xl bg-slate-900 md:border dark:border-slate-700 text-white items-center text-center mx-auto p-4 py-16 md:px-12 md:py-20 space-y-8 md:space-y-0 grid md:grid-cols-3 md:rounded-3xl">
+        <a href="#" class="text-3xl">↑</a>
+
+        <div class="md:-order-1 md:text-left">
+            <h2 class="text-4xl">NexTecH</h2>
+            <p>Technology Integration Specialists</p>
+            <p class="mt-4 text-slate-500 text-xs">© <script>document.write(new Date().getFullYear())</script> NexTecH. All rights reserved. Claris and Filemaker are registered trademarks of Claris International Inc.</p>
+        </div>
+    
+        <div class="flex flex-col md:text-right font-semibold">        
+            <a href="http://blog.nextechnoz.com"><span class="underline hover:no-underline">Blog</span></a>
+            <a href="https://www.claris.com/partners/profile/company.10000000212/"><span class="underline hover:no-underline">Claris Partner Network</span></a>
+            <a href="https://github.com/NexTecHnoz"><span class="underline hover:no-underline">Github</span></a>
+            <a href="https://www.youtube.com/channel/UC2mn4eLgwW08Q49fag0YntQ"><span class="underline hover:no-underline">YouTube</span></a>
+            <p class="mt-2 text-xs">website ♡ <a class="underline hover:no-underline" href="https://sproocing.com">sprooc.ing</a></p>
+        </div>
+    </footer>
 </body>
 </html>
