@@ -1,0 +1,36 @@
+<!-- Developed by Sprooc.ing. Contact willow@sprooc.ing -->
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NexTecH - Database & Website Development in Las Vegas">
+    <meta name="author" content="NexTecH">
+    <title>DJ Layland - NexTecH</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script>
+        (function () {
+            var saved; try { saved = localStorage.getItem('theme'); } catch (e) {}
+            var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+            document.documentElement.classList.toggle('dark', dark);
+        })();
+    </script>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <meta content="https://nextechnoz.com" property="og:url">
+    <meta content="https://nextechnoz.com/images/nextech-thumb.png" property="og:image">
+</head>
+
+<body class="bg-slate-200 text-zinc-900 dark:bg-zinc-900 dark:text-white min-h-svh grid place-content-center text-center">
+
+    <div class="p-4 mb-20"> 
+        <img src="./img/sand.jpg" alt="" class="m-3 mx-auto aspect-square w-48 rounded-full object-cover">
+  
+        <div class="my-8">
+            <h1 class="pb-2 text-xl">DJ Layland</h1>
+        </div>
+        
+        <a href="/" class="inline-block rounded-md bg-zinc-900 px-5 py-3 text-white hover:opacity-70 dark:bg-slate-200 dark:text-black">nextechnoz.com</a>
+    </div>
+   </body>
+</html>

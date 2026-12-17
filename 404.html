@@ -4,28 +4,33 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
     <meta name="description" content="NexTecH - Database & Website Development in Las Vegas">
     <meta name="author" content="NexTecH">
-    <title>NexTecH - Database & Website Development in Las Vegas</title>
-    <link rel="stylesheet" href="./././css/style.css" type="text/css">
-    <link rel="icon" href="./././images/favicon.png" type="image/x-icon">
-    <meta content="https://nextechnoz.com" property="og:url">
-    <meta content="https://nextechnoz.com/images/nextech-thumb.png" property="og:image">
+    <title>Page not found | NexTecH</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script>
+        (function () {
+            var saved; try { saved = localStorage.getItem('theme'); } catch (e) {}
+            var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+            document.documentElement.classList.toggle('dark', dark);
+        })();
+    </script>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
 
-<body class="bg-slate-200 text-slate-900 dark:bg-slate-900 dark:text-white min-h-svh grid place-content-center text-center select-none">
+<body class="bg-slate-200 text-zinc-900 dark:bg-zinc-900 dark:text-white min-h-svh grid place-content-center text-center">
 
     <div class="p-4 mb-20"> 
-        <img src="./././images/tbrun1.png" class="w-64 max-w-[300px] m-3">
+        <img src="/img/tbrun1.png" alt="" class="mx-auto m-3 w-64 max-w-[300px]">
   
         <div class="my-8">
-            <p class="text-3xl pb-2">Oh no! 404</p>
+            <h1 class="pb-2 text-3xl">Oh no! 404</h1>
             <p>That page was not found on this server.</p>
         </div>
         
-        <a href="/" class="bg-slate-900 text-white dark:bg-slate-200 dark:text-black hover:opacity-70 max-w-fit rounded-md p-3 px-5">Go home</a>
+        <a href="/" class="inline-block rounded-md bg-zinc-900 px-5 py-3 text-white hover:opacity-70 dark:bg-slate-200 dark:text-black">Go home</a>
     </div>
    </body>
 </html>
